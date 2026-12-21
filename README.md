@@ -12,6 +12,10 @@ The source code is not public at the moment.
 
 ![Usages Lens on TypeScript code](images/screenshot-typescript.png)
 
+Or inline, at the end of the line (`"usagesLens.position": "inline"`):
+
+![Usages Lens counts inline](images/screenshot-inline.png)
+
 ## Install
 
 - **Cursor**: Extensions panel, search for "Usages Lens", or see it on
@@ -28,6 +32,7 @@ TypeScript works out of the box.
 | Setting | Default | What it does |
 | --- | --- | --- |
 | `usagesLens.enabled` | `true` | Turns the counts on or off. |
+| `usagesLens.position` | `above` | `above`: on a line of its own above the declaration, like IntelliJ. `inline`: at the end of the declaration's own line. |
 | `usagesLens.languages` | `kotlin`, `typescript`, `typescriptreact` | Languages that get counts. Add `javascript`, `javascriptreact` or `java`. |
 | `usagesLens.kinds` | class, interface, object, enum, function, method, property, typeAlias | Kinds of declaration that get a count. |
 | `usagesLens.showImplementations` | `true` | Also show implementation counts. |
