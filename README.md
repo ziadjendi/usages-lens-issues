@@ -2,19 +2,19 @@
 
 # Usages Lens: Kotlin + TypeScript
 
-IntelliJ-style usage and implementation counts above every class, interface, object, function and
+Usage and implementation counts next to every class, interface, object, function and
 property in Kotlin and TypeScript, in VS Code and Cursor. Click a count to see where it is used.
 
 This repository is the home of the extension: report wrong counts, suggest ideas and ask questions here.
 The source code is not public at the moment.
 
-![Usages Lens on Kotlin code](images/screenshot-kotlin.png)
+![Usages Lens on Kotlin code](images/screenshot-inline.png)
+
+Or above the declaration, on a line of its own (`"usagesLens.position": "above"`):
+
+![Usages Lens counts above the declaration](images/screenshot-kotlin.png)
 
 ![Usages Lens on TypeScript code](images/screenshot-typescript.png)
-
-Or inline, at the end of the line (`"usagesLens.position": "inline"`):
-
-![Usages Lens counts inline](images/screenshot-inline.png)
 
 ## Install
 
@@ -32,7 +32,7 @@ TypeScript works out of the box.
 | Setting | Default | What it does |
 | --- | --- | --- |
 | `usagesLens.enabled` | `true` | Turns the counts on or off. |
-| `usagesLens.position` | `above` | `above`: on a line of its own above the declaration, like IntelliJ. `inline`: at the end of the declaration's own line. |
+| `usagesLens.position` | `inline` | `inline`: at the end of the declaration's own line. `above`: on a line of its own above the declaration, like IntelliJ. |
 | `usagesLens.languages` | `kotlin`, `typescript`, `typescriptreact` | Languages that get counts. Add `javascript`, `javascriptreact` or `java`. |
 | `usagesLens.kinds` | class, interface, object, enum, function, method, property, typeAlias | Kinds of declaration that get a count. |
 | `usagesLens.showImplementations` | `true` | Also show implementation counts. |
