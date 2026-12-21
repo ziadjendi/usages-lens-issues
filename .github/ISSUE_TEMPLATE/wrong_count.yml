@@ -1,0 +1,35 @@
+name: Wrong or missing count
+description: A count is wrong, missing, or shows where it should not.
+labels: [bug]
+body:
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options: [Kotlin, TypeScript, JavaScript, Java, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Code
+      description: The declaration and, if you can, where it is used. A screenshot helps too.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected and what you saw
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Debug output
+      description: Turn on `usagesLens.debug` and paste the matching lines from the Usages Lens output channel.
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Editor, Usages Lens and language extension versions
+      placeholder: "Cursor 2.x, Usages Lens 0.1.0, Kotlin by JetBrains 0.0.245"
