@@ -34,7 +34,7 @@ TypeScript works out of the box.
 | `usagesLens.enabled` | `true` | Turns the counts on or off. |
 | `usagesLens.position` | `inline` | `inline`: at the end of the declaration's own line. `above`: on a line of its own above the declaration, like IntelliJ. |
 | `usagesLens.languages` | `kotlin`, `typescript`, `typescriptreact` | Languages that get counts. Add `javascript`, `javascriptreact` or `java`. |
-| `usagesLens.kinds` | class, interface, object, enum, function, method, property, typeAlias | Kinds of declaration that get a count. |
+| `usagesLens.kinds` | class, interface, object, enum, function, method, property, typeAlias | Kinds of declaration that get a count. In TypeScript and JavaScript, a constant that holds a function (`const Page = () => ...`) counts as a function. |
 | `usagesLens.showImplementations` | `true` | Also show implementation counts. |
 | `usagesLens.showOnOverrides` | `false` | Also show a count above `override` members. |
 | `usagesLens.hideZero` | `false` | Hide `no usages`. |
